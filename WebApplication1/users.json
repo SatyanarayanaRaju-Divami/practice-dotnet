@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "age": 28,
+    "city": "New York"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "age": 32,
+    "city": "Los Angeles"
+  },
+  {
+    "id": 3,
+    "name": "Mike Johnson",
+    "email": "mike.johnson@example.com",
+    "age": 25,
+    "city": "Chicago"
+  },
+  {
+    "id": 4,
+    "name": "Sarah Williams",
+    "email": "sarah.williams@example.com",
+    "age": 30,
+    "city": "Houston"
+  },
+  {
+    "id": 5,
+    "name": "Robert Brown",
+    "email": "robert.brown@example.com",
+    "age": 35,
+    "city": "Phoenix"
+  }
+]
