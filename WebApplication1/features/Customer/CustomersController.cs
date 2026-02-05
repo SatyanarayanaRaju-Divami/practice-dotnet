@@ -19,7 +19,7 @@ public class CustomersController : ControllerBase
     }
 
     [HttpPost]
-    public async Task<IActionResult> Create(CreateCustomerDto dto)
+    public async Task<IActionResult> Create([FromBody]CreateCustomerDto dto)
     {
         var customer = await _service.CreateAsync(dto);
 
@@ -31,7 +31,7 @@ public class CustomersController : ControllerBase
     }
 
     [HttpPut("{id}")]
-    public async Task<IActionResult> Edit(int id, CreateCustomerDto dto)
+    public async Task<IActionResult> Edit([FromRoute]int id, [FromBody]CreateCustomerDto dto)
     {
         var customer = await _service.EditAsync(id, dto);
         return Ok(new CustomerDto
@@ -42,7 +42,7 @@ public class CustomersController : ControllerBase
     }
 
     [HttpGet("{id}")]
-    public async Task<IActionResult> GetById(int id)
+    public async Task<IActionResult> GetById([FromRoute]int id)
     {
         var customer = await _service.GetByIdAsync(id);
         if (customer == null) return NotFound();
@@ -67,7 +67,7 @@ public class CustomersController : ControllerBase
     }
 
     [HttpDelete("{id}")]
-    public async Task<IActionResult> Delete(int id)
+    public async Task<IActionResult> Delete([FromRoute]int id)
     {
         var deleted = await _service.DeleteAsync(id);
         if (!deleted) return NotFound();
